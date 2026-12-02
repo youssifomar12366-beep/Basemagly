@@ -1,0 +1,21 @@
+{
+  "universityId": "minia-university",
+  "collegeId": "faculty-of-computers-and-information",
+  "semesters": [
+    {
+      "id": "first",
+      "name": {
+        "ar": "الترم الأول",
+        "en": "First semester"
+      }
+    },
+    {
+      "id": "second",
+      "name": {
+        "ar": "الترم الثاني",
+        "en": "Second semester"
+      }
+    }
+  ],
+  "academicYears": []
+}

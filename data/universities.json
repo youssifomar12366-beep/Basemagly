@@ -1,0 +1,21 @@
+{
+  "universities": [
+    {
+      "id": "minia-university",
+      "name": {
+        "ar": "جامعة المنيا",
+        "en": "Minia University"
+      },
+      "colleges": [
+        {
+          "id": "faculty-of-computers-and-information",
+          "name": {
+            "ar": "كلية الحاسبات والمعلومات",
+            "en": "Faculty of Computers and Information"
+          },
+          "catalog": "./data/universities/minia-university/colleges/faculty-of-computers-and-information/catalog.json"
+        }
+      ]
+    }
+  ]
+}
